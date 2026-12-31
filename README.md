@@ -90,52 +90,30 @@ Currently building practical projects that combine statistical thinking with rea
 
 ---
 
+
 ## 🛠️ Technical Skills
 
-**Programming & Analysis**
-- Python (Pandas, NumPy, Scikit-learn)
-- R
-- SQL (PostgreSQL)
+### Programming & Data Analysis
 
-**Data Visualization & BI**
-- Power BI
-- Excel
-- Matplotlib
-- Seaborn
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Statistics & Modeling**
-- Regression Analysis
-- Hypothesis Testing
-- Statistical Inference
-- Logistic Regression
-- Predictive Modeling
-- Portfolio Optimization
+### Business Intelligence & Visualization
 
----
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
-## 🚀 Featured Projects
+### Machine Learning & Tools
 
-### 1. Credit Default Prediction
-Predicting loan default using logistic regression and Lending Club loan data.
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Tools:** Python, Pandas, Scikit-learn, Statistical Analysis
-
-### 2. Banking Customer Churn Analysis
-Analyzing customer behavior and identifying factors associated with customer churn.
-
-**Tools:** Python, Pandas, Power BI
-
-### 3. Loan Portfolio Risk Analysis
-Using SQL to analyze loan defaults, portfolio performance, and financial risk.
-
-**Tools:** PostgreSQL, SQL, Data Analysis
-
-### 4. Oil Sales Analytics Dashboard
-Developing an interactive dashboard to analyze oil sales performance across Saudi Arabia.
-
-**Tools:** Power BI, DAX, Data Modeling
-
----
 
 ## 🎓 Education
 
