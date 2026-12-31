@@ -38,9 +38,9 @@ Currently building practical projects that combine statistical thinking with rea
 
 ## 🚀 Featured Projects
 
-### 1. Credit Default Prediction
+### 1. [Credit Default Prediction](https://github.com/dag-arch/credit-default-prediction)
 
-Predicting loan default using logistic regression and Lending Club loan data.
+Predicting loan default using logistic regression and Lending Club data.
 
 **Tools:** Python, Pandas, Scikit-learn, Statistical Analysis
 
