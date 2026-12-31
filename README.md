@@ -10,29 +10,6 @@ Currently building practical projects that combine statistical thinking with rea
 
 ---
 
-## 🛠️ Technical Skills
-
-**Programming & Analysis**
-- Python (Pandas, NumPy, Scikit-learn)
-- R
-- SQL (PostgreSQL)
-
-**Data Visualization & BI**
-- Power BI
-- Excel
-- Matplotlib
-- Seaborn
-
-**Statistics & Modeling**
-- Regression Analysis
-- Hypothesis Testing
-- Statistical Inference
-- Logistic Regression
-- Predictive Modeling
-- Portfolio Optimization
-
----
-
 ## 🚀 Featured Projects
 
 ### 1. Credit Default Prediction
